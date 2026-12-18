@@ -1,0 +1,56 @@
+/* =========================================================
+   GLOBAL STYLES
+   Smooth scrolling when clicking internal section links
+   ========================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================================================
+   HERO BANNER STYLING
+   Adds a blue gradient background and spacious height
+   ========================================================= */
+.hero-banner {
+  min-height: 360px;
+  background: linear-gradient(135deg, #0d6efd 0%, #0a3d91 100%);
+}
+
+.hero-description {
+  max-width: 680px;
+}
+
+/* =========================================================
+   WORKSHOP CARDS & IMAGE PLACEHOLDER STYLING
+   Keeps card heights uniform and shows a clean gray box
+   until you insert your own image file paths
+   ========================================================= */
+.workshop-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.workshop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.workshop-img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;            /* Crops images cleanly without stretching */
+  background-color: #dee2e6;    /* Visible placeholder background while src="" is empty */
+}
+
+/* =========================================================
+   FOOTER LINK HOVER EFFECT
+   ========================================================= */
+.footer-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
